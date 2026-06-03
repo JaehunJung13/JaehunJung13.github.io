@@ -17,7 +17,7 @@ description:
 
 ### Working Papers
 
-- ###### Narratives in Motion: Perception-Driven Geopolitical Risk in Korea (with Dooyeon Cho), Revise & Resubmit.
+- ###### Narratives in Motion: Perception-Driven Geopolitical Risk in Korea (with Dooyeon Cho).
 
 - ###### Beyond Words: Nonverbal Communication and Financial Market Responses (with Dooyeon Cho), Under Reivew.
 
