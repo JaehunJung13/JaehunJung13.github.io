@@ -9,7 +9,7 @@ description:
 
 ### Publications
 
-- ###### The Phillips Curve and Inflation Expectations: A Machine Learning Perspective (with Dooyeon Cho), ***Studies in Nonlinear Dynamics & Econometrics***, Forthcoming.
+- ###### The Phillips Curve and Inflation Expectations: A Machine Learning Perspective (with Dooyeon Cho), ***Studies in Nonlinear Dynamics & Econometrics***, 30, 911-941, 2026.
 
 - ###### Mind the Tone: Responses of Inflation Expectations to Central Bankers’ Speeches (with Dooyeon Cho), ***Journal of International Money and Finance***, 160, 103452, 2026.
 
@@ -19,7 +19,7 @@ description:
 
 - ###### Narratives in Motion: Perception-Driven Geopolitical Risk in Korea (with Dooyeon Cho).
 
-- ###### Beyond Words: Nonverbal Communication and Financial Market Responses (with Dooyeon Cho), Under Reivew.
+- ###### Nonverbal Central Bank Communication and High-Frequency Financial Market Responses: Evidence from Korea (with Dooyeon Cho), Revise & Resubmit.
 
 
 ---
